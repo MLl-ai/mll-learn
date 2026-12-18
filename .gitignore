@@ -1,0 +1,34 @@
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+venv/
+.venv/
+venv311/
+
+# 本地模型权重（体积大，用 download_model.py / HF 重新下载）
+Qwen3-0.6B/
+embeddinggemma-2/
+bge-reranker-v2-m3/
+*.safetensors
+*.bin
+*.gguf
+*.onnx
+*.pt
+
+# 运行时生成的向量库、训练数据与微调产物
+chroma_db/
+rag-demo/chroma_db/
+rag-demo/lora_data/
+rag-demo/lora_out/
+
+# 原始制度文档（公司内部资料，不入库）
+data/*.pdf
+rag-demo/data/*.pdf
+
+# 截图、日志、本地密钥
+.screenshots/
+*.log
+.env
+.env.*
